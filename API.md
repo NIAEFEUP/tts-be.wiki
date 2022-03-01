@@ -35,6 +35,7 @@ Retrieve all the faculties in the University of Porto.
       "name": "Página da Faculdade de Arquitectura",
       "last_updated": "2022-02-19T14:41:13Z"
     }
+}
 ```
 
 # Course 
