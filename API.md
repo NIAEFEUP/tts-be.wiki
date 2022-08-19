@@ -3,11 +3,7 @@ The backend is divided in four modules and the full documentation can be consult
 - [Courses](https://documenter.getpostman.com/view/15267940/UzXNUHNh): This collection regards the courses in all faculties of Porto university.    
 - [Course units](https://documenter.getpostman.com/view/15267940/UzXNUHNf): The API in this module is focused on retrieving the units of a course.  
 - [Schedule](https://documenter.getpostman.com/view/15267940/UzXNUHT6): This collection retrieves the information linked to each course unit schedule.  
- 
-## OpenAPI v3.0
-The API is also available as an OpenAPI in version 3.0 at swagger: [NIAEFEUP_TTS](https://app.swaggerhub.com/apis/Jumaruba/NIAEFEUP_TTS/1.0.0)
-The complete `yaml` schema can also be consulted in the `docs` folder. 
-
 
 ## Changelog 
 - _Wednesday Jul 27, 2022_: Transferred the API to Postman and Open API v3.0. 
+- _Friday Aug 19, 2022_: Remove API v3.0 as it is out-of-date. 
