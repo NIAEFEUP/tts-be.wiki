@@ -1,30 +1,35 @@
-This is the backend for timetable selector. 
-## Installation 
-### Prerequisites
+Welcome to the backend of the [time table selector](https://ni.fe.up.pt/tts/planner)!
+
+# What is the TTS?
+
+The TTS, or Time Table Selector, is a platform developed by [NIAEFEUP](https://ni.fe.up.pt/) to help students from UPorto University to build their 
+subject schedules for the next year. 
+
+One might think that this is a little bit unuseful. I mean, we don't need a full program to do this, right? Yah, but
+you also don't need a website to schedule a meeting between friends like Doodle, but it eases life and we can solve our problems in an organized and fancy way :sparkles:!  
+
+
+This backend is mainly responsible for **cleaning** the databases and providing the **API** to the [frontend](https://github.com/NIAEFEUP/tts-revamp-fe). 
+
+
+# Installation 
+## Prerequisites
 - `docker`
 - `docker-compose` 
 
-### Installing docker 
-to install docker, take a look on the [official website](https://www.docker.com/) and follow the [`Get docker`](https://docs.docker.com/get-docker/) section to install it. If you're using windows, make sure to have the [`wsl`](https://docs.microsoft.com/en-us/windows/wsl/install) installed.   
+## Installing docker 
+To install docker, take a look on the [official website](https://www.docker.com/) and follow the [`Get docker`](https://docs.docker.com/get-docker/) section to install it. If you're using windows, make sure to have the [`wsl`](https://docs.microsoft.com/en-us/windows/wsl/install) installed.   
 
 In case you're using linux, after installing docker check the [`Manage Docker as a non-root user`](https://docs.docker.com/engine/install/linux-postinstall/), so you can use docker without the `sudo` command.  
 
 
-## Usage 
-> :warning: **Warning** : In case you have __already build the server before and want to build it again__, be sure to delete the folder in `mysql/data`. You can do this by running `sudo rm -r mysql/data/`. To make your life easier, you can simply run the `build_dev.sh` script: `sudo ./build_dev.sh`. The sudo permission is necessary to delete the `mysql/data` folder.  
+# Usage 
 
-### Development environment 
-You can start developing by building the local server with docker:
-
-```yaml
-docker-compose build . 
+```bash 
+sudo bash ./scripts/exec.sh     # Linux
+./scripts/exec.ps1              # Windows 
 ```
 
-```yaml
-docker-compose up 
-```
+Pretty easy, isn't it? 😊 
 
-As well as the build, the running command can also be executed with the `run_dev.sh` script by executing: `./run_dev.sh`. 
- 
 
-> :warning: **Warning**: it's likely that the first execution of `docker-compose up` after building won't work, since django doesn't wait for the database being populated to executed. Thus, if that's your ccase, execute it again. 
