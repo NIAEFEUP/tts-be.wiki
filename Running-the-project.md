@@ -1,5 +1,3 @@
-# Running the Project (Backend)
-
 This page covers **backend** setup. The frontend must already be running before you start the backend — see the [frontend setup guide](https://github.com/NIAEFEUP/tts-fe/wiki/Running-the-project) if you haven't done that yet.
 
 > **Before you start:** Make sure you have been added to the NIAEFEUP GitHub organisation. If you haven't, ask a coordinator.
