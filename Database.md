@@ -1,5 +1,3 @@
-# Database
-
 The backend uses **SQLite** for local development and stores it at `django/tts_be/database.db`. The database is pre-populated with real course and schedule data scraped from Sigarra.
 
 ---
