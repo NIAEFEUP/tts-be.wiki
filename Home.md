@@ -8,29 +8,16 @@ The backend is responsible for **cleaning and serving university data** and prov
 
 | | |
 |---|---|
-| **New to the project?** | Start with [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database) and [API](https://github.com/NIAEFEUP/tts-be/wiki/API) |
+| **Setting up?** | Follow the [Running the project](https://github.com/NIAEFEUP/tts-be/wiki/Running-the-project) guide |
+| **New to the codebase?** | Read [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database) and [API](https://github.com/NIAEFEUP/tts-be/wiki/API) |
 | **Want to contribute?** | Read the [Contributing guide](https://github.com/NIAEFEUP/tts-be/blob/develop/.github/CONTRIBUTING.md) |
 | **API reference?** | See [tts-niaefeup.readme.io](https://tts-niaefeup.readme.io/) |
-
-### Prerequisites
-
-- `docker`
-- `docker-compose`
-
-```bash
-# Clone and set up
-git clone git@github.com:NIAEFEUP/tts-be.git
-cp django/.env.example django/.env  # fill in required values
-docker compose build
-docker compose up
-```
-
-See [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database) for loading the initial data.
 
 ---
 
 ## Wiki Pages
 
+- [Running the project](https://github.com/NIAEFEUP/tts-be/wiki/Running-the-project)
 - [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database)
 - [API](https://github.com/NIAEFEUP/tts-be/wiki/API)
 - [Exchange](https://github.com/NIAEFEUP/tts-be/wiki/Exchange)
