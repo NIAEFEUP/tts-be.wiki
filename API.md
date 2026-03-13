@@ -1,5 +1,3 @@
-# API
-
 The TTS backend exposes a REST API consumed by the frontend. All endpoints are served at `https://tts-dev.niaefeup.pt/api` in development and `https://tts.niaefeup.pt/api` in production.
 
 ---
