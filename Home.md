@@ -1,35 +1,54 @@
-Welcome to the backend of the [time table selector](https://ni.fe.up.pt/tts/planner)!
+Welcome to the backend wiki for [TTS — Time Table Selector](https://tts.niaefeup.pt), developed by [NIAEFEUP](https://ni.fe.up.pt).
 
-# What is the TTS?
+The backend is responsible for **cleaning and serving university data** and providing the **REST API** consumed by the [frontend](https://github.com/NIAEFEUP/tts-fe).
 
-The TTS, or Time Table Selector, is a platform developed by [NIAEFEUP](https://ni.fe.up.pt/) to help students from UPorto University to build their 
-subject schedules for the next year. 
+---
 
-One might think that this is a little bit unuseful. I mean, we don't need a full program to do this, right? Yah, but
-you also don't need a website to schedule a meeting between friends like Doodle, but it eases life and we can solve our problems in an organized and fancy way :sparkles:!  
+## Getting Started
 
+| | |
+|---|---|
+| **New to the project?** | Start with [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database) and [API](https://github.com/NIAEFEUP/tts-be/wiki/API) |
+| **Want to contribute?** | Read the [Contributing guide](https://github.com/NIAEFEUP/tts-be/blob/develop/.github/CONTRIBUTING.md) |
+| **API reference?** | See [tts-niaefeup.readme.io](https://tts-niaefeup.readme.io/) |
 
-This backend is mainly responsible for **cleaning** the databases and providing the **API** to the [frontend](https://github.com/NIAEFEUP/tts-revamp-fe). 
+### Prerequisites
 
-
-# Installation 
-## Prerequisites
 - `docker`
-- `docker-compose` 
+- `docker-compose`
 
-## Installing docker 
-To install docker, take a look on the [official website](https://www.docker.com/) and follow the [`Get docker`](https://docs.docker.com/get-docker/) section to install it. If you're using windows, make sure to have the [`wsl`](https://docs.microsoft.com/en-us/windows/wsl/install) installed.   
-
-In case you're using linux, after installing docker check the [`Manage Docker as a non-root user`](https://docs.docker.com/engine/install/linux-postinstall/), so you can use docker without the `sudo` command.  
-
-
-# Usage 
-
-```bash 
-sudo bash ./scripts/exec.sh     # Linux
-./scripts/exec.ps1              # Windows 
+```bash
+# Clone and set up
+git clone git@github.com:NIAEFEUP/tts-be.git
+cp django/.env.example django/.env  # fill in required values
+docker compose build
+docker compose up
 ```
 
-Pretty easy, isn't it? 😊 
+See [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database) for loading the initial data.
 
+---
 
+## Wiki Pages
+
+- [Database](https://github.com/NIAEFEUP/tts-be/wiki/Database)
+- [API](https://github.com/NIAEFEUP/tts-be/wiki/API)
+- [Exchange](https://github.com/NIAEFEUP/tts-be/wiki/Exchange)
+- [Contributing guide](https://github.com/NIAEFEUP/tts-be/blob/develop/.github/CONTRIBUTING.md)
+
+---
+
+## Active Milestones
+
+| Milestone | Focus |
+|-----------|-------|
+| [Feup Exchange](https://github.com/NIAEFEUP/tts-be/milestone/3) | Schedule exchange feature |
+| [Collaborative Sessions](https://github.com/NIAEFEUP/tts-be/milestone/6) | Real-time collaborative planning |
+
+---
+
+## Related
+
+- [TTS Frontend](https://github.com/NIAEFEUP/tts-fe)
+- [API Documentation](https://tts-niaefeup.readme.io/)
+- [NIAEFEUP](https://ni.fe.up.pt)
