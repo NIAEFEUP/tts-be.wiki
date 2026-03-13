@@ -6,7 +6,7 @@ The backend uses **SQLite** for local development and stores it at `django/tts_b
 
 ### Option A — Download from Google Drive (recommended)
 
-Download `database.db` from the [NIAEFEUP Google Drive](https://drive.google.com/drive/folders/17vEa8E6kUp3EiIO7f4zYzcua2g-zZKeP) (NIAEFEUP members only) and place it at:
+Download `database.db` from the [NIAEFEUP Google Drive](https://drive.google.com/drive/folders/1VnOQmH_x2a_ajxHeeSoa3bqE1C2BSGNI) (NIAEFEUP members only) and place it at:
 
 ```
 tts-be/django/tts_be/database.db
